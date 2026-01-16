@@ -1,0 +1,11 @@
+# Requirements
+
+This file lists the necessary packages for the FastAPI backend.
+
+## Installation
+
+To install the required packages, run:
+
+```bash
+pip install fastapi uvicorn sqlalchemy alembic
+```
